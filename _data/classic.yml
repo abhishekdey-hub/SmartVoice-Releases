@@ -1,0 +1,12 @@
+id: classic
+version: "5.1.2.5-classic"
+date: "2026-12-29"
+apk: "SmartVoice-Classic-5.1.2.5-classic.apk"
+url: "https://github.com/abhishekdey-hub/SmartVoice-Releases/releases/download/classic-v1.0.0/SmartVoice-Classic-5.1.2.5-classic.apk"
+voice: "English (India) — Rishi"
+folder: "/storage/emulated/0/VocalizerEx2"
+shortcuts: "Download voices & Text-to-speech settings"
+title_en: "SmartVoice Classic"
+title_hi: "स्मार्टवॉइस क्लासिक"
+desc_en: "Vocalizer Expressive-focused Android TTS build with built-in English (India) — Rishi."
+desc_hi: "Vocalizer Expressive पर केंद्रित Android TTS बिल्ड, इन-बिल्ट English (India) — Rishi आवाज़ के साथ।"
