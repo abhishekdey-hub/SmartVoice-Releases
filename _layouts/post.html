@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article>
+  <p>
+    {% if page.pair_url %}
+      {% if page.lang == "hi" %}
+        <a href="{{ site.baseurl }}{{ page.pair_url }}">Read in English</a>
+      {% else %}
+        <a href="{{ site.baseurl }}{{ page.pair_url }}">हिन्दी में पढ़ें</a>
+      {% endif %}
+    {% endif %}
+  </p>
+
+  <h2>{{ page.title }}</h2>
+  <p><small>{{ page.date | date: "%Y-%m-%d" }}</small></p>
+
+  <div>
+    {{ content }}
+  </div>
+
+  {% include feedback-box.html lang=page.lang %}
+</article>
