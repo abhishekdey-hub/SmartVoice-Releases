@@ -1,0 +1,14 @@
+title: "SmartVoice Releases"
+description: "Vocalizer Expressive-focused Android TTS releases"
+url: "https://abhishekdey-hub.github.io"
+baseurl: "/SmartVoice-Releases"
+
+markdown: kramdown
+permalink: /posts/:year-:month-:day-:slug/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
