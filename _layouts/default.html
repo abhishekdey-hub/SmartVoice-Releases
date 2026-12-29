@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page.title | default: site.title }}</title>
+</head>
+<body>
+  <header>
+    <nav aria-label="Language switcher">
+      <a href="{{ site.baseurl }}/">English</a> |
+      <a href="{{ site.baseurl }}/hi/">हिन्दी</a>
+    </nav>
+    <h1>{{ site.title }}</h1>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer>
+    <p>Original reference: <a href="https://poretsky.github.io/android/smartvoice/">SmartVoice</a></p>
+    <p>Indian Help for Blind team &amp; Abhishek Dey</p>
+  </footer>
+</body>
+</html>
