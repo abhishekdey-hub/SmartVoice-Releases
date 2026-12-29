@@ -8,8 +8,11 @@
 <body>
   <header>
     <nav aria-label="Language switcher">
-      <a href="{{ site.baseurl }}/">English</a> |
-      <a href="{{ site.baseurl }}/hi/">हिन्दी</a>
+      {% if page.lang == "hi" %}
+        <a href="{{ site.baseurl }}/">English</a>
+      {% else %}
+        <a href="{{ site.baseurl }}/hi/">हिन्दी</a>
+      {% endif %}
     </nav>
     <h1>{{ site.title }}</h1>
   </header>
