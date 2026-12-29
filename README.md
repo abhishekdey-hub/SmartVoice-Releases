@@ -1,4 +1,6 @@
-# SmartVoice-Releases# SmartVoice Classic
+# SmartVoice-Releases
+
+# SmartVoice Classic
 
 A focused, **Vocalizer Expressive**-oriented Android Text-to-Speech (TTS) build customized from the open-source **SmartVoice5** project. It keeps the core structure of the original codebase while streamlining voice handling around local Vocalizer Expressive data.
 
