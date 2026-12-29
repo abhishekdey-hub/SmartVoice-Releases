@@ -19,6 +19,14 @@ title: SmartVoice Releases
 
 [Download APK]({{ rel.url }})
 
+## How It Works & Features (Classic Build)
+
+- **Focused Vocalizer Expressive build:** Tailored around Vocalizer Expressive rather than upstream robot voices or external TTS aggregation.
+- **Per-voice tuning:** Volume, speech rate, and pitch can be adjusted individually for supported voices.
+- **Emoji voice support:** Recognizes emojis and supports assigning a dedicated voice where available.
+- **Notification panel helper:** Keeping notification access enabled during regular screen-reader use helps prevent the system from unloading the synthesizer too soon.
+- **Language & fallback rules:** Supports automatic text-language detection with alphabet-group fallbacks (Latinic, Arabic, Cyrillic, CJK) and single-voice/default-voice overrides where applicable.
+
 ## Latest Updates (English)
 
 <ul>
