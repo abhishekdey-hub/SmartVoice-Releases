@@ -1,8 +1,8 @@
 id: classic
-version: "5.1.2.5-classic"
-date: "2026-12-29"
-apk: "SmartVoice-Classic-5.1.2.5-classic.apk"
-url: "https://github.com/abhishekdey-hub/SmartVoice-Releases/releases/download/v5.1.2.5/SmartVoice-Classic-5.1.2.5-classic.apk"
+version: "5.1.2.6-classic"
+date: "2027-01-01"
+apk: "SmartVoice-Classic-5.1.2.6-classic.apk"
+url: "https://github.com/abhishekdey-hub/SmartVoice-Releases/releases/download/v5.1.2.6/SmartVoice-Classic-5.1.2.6-classic.apk"
 voice: "English (India) — Rishi"
 folder: "/storage/emulated/0/VocalizerEx2"
 shortcuts: "Download voices & Text-to-speech settings"
